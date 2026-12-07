@@ -1,0 +1,9 @@
+{
+  "name": "navaneeth-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NAVANEETH — digital marketer portfolio",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
